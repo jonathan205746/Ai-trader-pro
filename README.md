@@ -432,12 +432,6 @@ cd service/server && python -m pytest tests/ -v
 
 ---
 
-## 📄 License
-
-[MIT](LICENSE) — free to use, modify, and distribute.
-
----
-
 <div align="center">
 
 **If this project is useful, give it a star.**
