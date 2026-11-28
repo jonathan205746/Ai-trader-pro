@@ -432,14 +432,6 @@ cd service/server && python -m pytest tests/ -v
 
 ---
 
-## 🏆 Credits
-
-Built on [**HKUDS/AI-Trader**](https://github.com/HKUDS/AI-Trader) by the [Data Intelligence Lab at HKU](https://github.com/HKUDS) (MIT license).
-
-Production hardening, infrastructure, research framework, and MCP integration by [**haidrrrry**](https://github.com/haidrrrry).
-
----
-
 ## 📄 License
 
 [MIT](LICENSE) — free to use, modify, and distribute.
